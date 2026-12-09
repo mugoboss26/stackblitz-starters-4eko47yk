@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="theme-color" content="#17251f">
+        <title>JT MUGO Measurement Book</title>
+          <link rel="stylesheet" href="styles.css">
+          </head>
+
+          <body>
+
+            <header class="header">
+                <div class="brand">
+                      <h2>JT MUGO</h2>
+                            <p>MEASUREMENT BOOK</p>
+                                </div>
+                                    <button id="menuBtn" aria-label="Open menu">☰</button>
+                                      </header>
+
+                                        <main class="container">
+
+                                            <section class="welcome">
+                                                  <p>WELCOME</p>
+                                                        <h1>Your Measurement Workspace</h1>
+                                                              <p>Manage your customers and garment measurements.</p>
+                                                                  </section>
+
+                                                                      <section class="stats">
+                                                                            <div class="stat-card">
+                                                                                    <h2 id="customerCount">0</h2>
+                                                                                            <p>Total Customers</p>
+                                                                                                  </div>
+                                                                                                        <div class="stat-card">
+                                                                                                                <h2>01</h2>
+                                                                                                                        <p>Workspace</p>
+                                                                                                                              </div>
+                                                                                                                                  </section>
+
+                                                                                                                                      <section class="actions">
+                                                                                                                                            <h2>Customer Management</h2>
+
+                                                                                                                                                  <button class="primary-btn" id="addCustomerBtn">
+                                                                                                                                                          + Add New Customer
+                                                                                                                                                                </button>
+
+                                                                                                                                                                      <div class="search-box">
+                                                                                                                                                                              <input
+                                                                                                                                                                                        type="search"
+                                                                                                                                                                                                  id="searchInput"
+                                                                                                                                                                                                            placeholder="Search name, phone or date..."
+                                                                                                                                                                                                                    >
+                                                                                                                                                                                                                          </div>
+                                                                                                                                                                                                                              </section>
+
+                                                                                                                                                                                                                                  <section class="customer-section">
+                                                                                                                                                                                                                                        <h2>Customer Records</h2>
+                                                                                                                                                                                                                                              <div id="customerList">
+                                                                                                                                                                                                                                                      <p class="empty">No customer records yet.</p>
+                                                                                                                                                                                                                                                            </div>
+                                                                                                                                                                                                                                                                </section>
+
+                                                                                                                                                                                                                                                                    <section class="form-section" id="customerForm">
+                                                                                                                                                                                                                                                                          <h2>New Customer</h2>
+
+                                                                                                                                                                                                                                                                                <label>Customer Name</label>
+                                                                                                                                                                                                                                                                                      <input id="customerName" type="text" placeholder="Full name">
+
+                                                                                                                                                                                                                                                                                            <label>Phone Number</label>
+                                                                                                                                                                                                                                                                                                  <input id="customerPhone" type="tel" placeholder="Phone number">
+
+                                                                                                                                                                                                                                                                                                        <label>Measurement Date</label>
+                                                                                                                                                                                                                                                                                                              <input id="measurementDate" type="date">
+
+                                                                                                                                                                                                                                                                                                                    <label>Garment Category</label>
+                                                                                                                                                                                                                                                                                                                          <select id="garmentCategory">
+                                                                                                                                                                                                                                                                                                                                  <option value="">Select garment</option>
+                                                                                                                                                                                                                                                                                                                                          <option>Women's Wear</option>
+                                                                                                                                                                                                                                                                                                                                                  <option>Men's Wear</option>
+                                                                                                                                                                                                                                                                                                                                                          <option>Native Wear</option>
+                                                                                                                                                                                                                                                                                                                                                                  <option>Trousers</option>
+                                                                                                                                                                                                                                                                                                                                                                          <option>Shirts</option>
+                                                                                                                                                                                                                                                                                                                                                                                  <option>Gowns</option>
+                                                                                                                                                                                                                                                                                                                                                                                          <option>Bridal Wear</option>
+                                                                                                                                                                                                                                                                                                                                                                                                  <option>Corporate Wear</option>
+                                                                                                                                                                                                                                                                                                                                                                                                          <option>Other</option>
+                                                                                                                                                                                                                                                                                                                                                                                                                </select>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                      <button class="primary-btn" id="saveCustomerBtn">
+                                                                                                                                                                                                                                                                                                                                                                                                                              Save Customer
+                                                                                                                                                                                                                                                                                                                                                                                                                                    </button>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                          <button class="secondary-btn" id="cancelBtn">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                  Cancel
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        </button>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                            </section>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                              </main>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                <footer>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <p>JT MUGO LTD</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <p>Beyond Excellence.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                          </footer>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <script src="script.js"></script>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            </body>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            </html>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
